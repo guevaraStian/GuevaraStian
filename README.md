@@ -77,9 +77,9 @@ width="320" height="220" style="object-fit:cover;border-radius:12px;">
 </td>
 
 <td align="center" width="360" style="padding:10px;">
-<h2 style="font-size:3em; font-weight:800;">Inteligencia Artificial IA</h2><br>
-<a href="https://github.com/guevaraStian/Inteligencia_Artificial_IA">
-<img src="02_IA.jpg"
+<h2 style="font-size:3em; font-weight:800;">APPs</h2> <br>
+<a href="https://github.com/guevaraStian/APPs_Aplicaciones_Moviles">
+<img src="07_apps.jpg"
 width="320" height="220" style="object-fit:cover;border-radius:12px;">
 </a>
 
@@ -101,15 +101,18 @@ width="320" height="220" style="object-fit:cover;border-radius:12px;">
 </tr>
 
 <!-- ROW 2 -->
-<tr>
+
 <td align="center" width="360" style="padding:10px;">
-<h2 style="font-size:3em; font-weight:800;">APPs</h2> <br>
-<a href="https://github.com/guevaraStian/APPs_Aplicaciones_Moviles">
-<img src="07_apps.jpg"
+<h2 style="font-size:3em; font-weight:800;">Inteligencia Artificial IA</h2><br>
+<a href="https://github.com/guevaraStian/Inteligencia_Artificial_IA">
+<img src="02_IA.jpg"
 width="320" height="220" style="object-fit:cover;border-radius:12px;">
 </a>
 
 </td>
+
+<tr>
+
 <td align="center" width="360" style="padding:10px;">
 <h2 style="font-size:3em; font-weight:800;">Terminal de comandos</h2> <br>
 <a href="https://github.com/guevaraStian/Terminal_De_Comandos_CMD_SHELL_CLI">
