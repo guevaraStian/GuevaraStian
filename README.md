@@ -101,7 +101,7 @@ width="320" height="220" style="object-fit:cover;border-radius:12px;">
 </tr>
 
 <!-- ROW 2 -->
-
+<tr>
 <td align="center" width="360" style="padding:10px;">
 <h2 style="font-size:3em; font-weight:800;">Inteligencia Artificial IA</h2><br>
 <a href="https://github.com/guevaraStian/Inteligencia_Artificial_IA">
@@ -111,7 +111,7 @@ width="320" height="220" style="object-fit:cover;border-radius:12px;">
 
 </td>
 
-<tr>
+
 
 <td align="center" width="360" style="padding:10px;">
 <h2 style="font-size:3em; font-weight:800;">Terminal de comandos</h2> <br>
