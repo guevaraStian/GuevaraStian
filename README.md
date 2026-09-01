@@ -53,8 +53,8 @@ Programo software con tecnología Blockchain. Conocimiento en formulación y ges
 
 ![GitHub Stats](./Estadisticas_Github.svg)
 
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=guevaraStian&theme=react&cache=true)](https://github.com/Ashutosh00710/github-readme-activity-graph)
 
-[![GuevaraStian](https://github-readme-activity-graph.vercel.app/graph?username=guevaraStian&theme=github-compact)](https://github.com/Ashutosh00710/github-readme-activity-graph)
 
 ------------------------
 
