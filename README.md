@@ -52,9 +52,9 @@ Programo software con tecnología Blockchain. Conocimiento en formulación y ges
 
 
 ![GitHub Stats](./Estadisticas_Github.svg)
+![Isocalendar Metrics](https://metrics.lecoq.io/guevaraStian?plugin_isocalendar=yes&plugin_isocalendar_duration=half-year)
 
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=guevaraStian&show_icons=true&theme=react)](https://github.com/anuraghazra/github-readme-stats)
 
 ------------------------
 
