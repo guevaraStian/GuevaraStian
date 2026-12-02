@@ -260,7 +260,7 @@ El ultrasonido puede mover objetos sin que el ojo del ser humano lo detecte, y l
 
 Hay Microcámaras del tamaño de un arroz (endoscópicas) que pueden ser usadas para espionaje, recomiendo comprar artefactos que con infrarojo detecten cámaras, asi esten apagadas. 
 
-<h2>Si se dan cuenta de alguno de estas violaciones a los derechos humanos y violaciones de neuro derechos, recuerden documentar lugar, hora y caracteristicas donde se realizo ese tipo de agresion y subirlas a un correo electronico donde quede guardado para siempre</h2>
+<h2>Si se dan cuenta de alguno de estas torturas, violaciones a los derechos humanos y violaciones de neuro derechos, recuerden documentar lugar, hora y características donde se realizo ese tipo de tortura y subirlas a un correo electrónico donde quede guardado para siempre</h2>
 
 
 Desde el 14 de abril 2026 esta es la visita ![Visitas del perfil](https://komarev.com/ghpvc/?username=GuevaraStian&color=red)
