@@ -252,13 +252,13 @@ Si desea confirmar si los microchips de su computador fueron alterados, recomien
 ![HTML13](https://img.shields.io/badge/SoundCloud-FF3300?style=for-the-badge&logo=soundcloud&logoColor=white)
 
 
-Los cuerpos humanos pueden estar secuestrados por medio de un "Neuro dust" instalado cerca ala medula espina y puede controlar el sistema nervioso, normalmente se comunican por ultrasonido y usan el efecto piezo eléctrico para cargarse. Recomiendo no ser transhumanistas en estos casos.
+Los cuerpos humanos pueden estar secuestrados por medio de un "Neuro dust" instalado cerca ala medula espinal y puede controlar el sistema nervioso, normalmente se comunican por ultrasonido y usan el efecto piezo eléctrico para cargarse. Recomiendo no ser transhumanistas en estos casos.
 
-Hay varias frecuencias electromagneticas que pueden afectar el cuerpo humano, causando mareos, quemaduras, cancer o la muerte, estas frecuencias puede ser emitidas por medio de laser de electromagnetismo, Recomiendo telas EMF para cuidar los órganos.
+Hay varias frecuencias electromagnéticas que pueden afectar el cuerpo humano, causando mareos, quemaduras, cáncer o la muerte, estas frecuencias puede ser emitidas por medio de laser de electromagnetismo, les recomiendo telas EMF para cuidar los órganos, si siente malestares físicos-psicologicos en un lugar y sospecha que puede ser nanotecnologia, recomiendo usar taser electrico en las partes del lugar con el fin de destruir cualquier nanotecnologia oculta (evitar electrocutar tuberias de gas).
 
-El ultrasonido puede mover objetos sin que el ojo del ser humano lo detecte, y los emisores del ultrasonido pueden ser microtecnologia, y pueden hacer tropezar a alguien. Recomiendo caminar con cuidado.
+El ultrasonido puede mover objetos sin que el ojo del ser humano lo detecte, y los emisores del ultrasonido pueden ser nanoelectronicos, y pueden hacer tropezar a alguien. Recomiendo caminar con cuidado.
 
-Hay Microcámaras del tamaño de un arroz (endoscópicas) que pueden ser usadas para espionaje, recomiendo comprar artefactos que con infrarojo detecten cámaras, asi esten apagadas. 
+Hay Microcámaras del tamaño de un arroz (endoscópicas) que pueden ser usadas para espionaje, recomiendo comprar artefactos que con infrarrojo detecten cámaras, así estén apagadas. Si esta en una casa donde sospecha que hay cámaras ocultas puede usar un taser electronico en las paredes, suelos o techos para destruir cualquier nanoelectronico posible (evitar electrocutar tuberias de gas). 
 
 <h2>Si se dan cuenta de alguno de estas torturas, violaciones a los derechos humanos y violaciones de neuro derechos, recuerden documentar lugar, hora y características donde se realizo ese tipo de tortura y subirlas a un correo electrónico donde quede guardado para siempre</h2>
 
