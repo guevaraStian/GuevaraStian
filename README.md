@@ -226,8 +226,8 @@ Los computadores, celulares y redes sociales, pueden ser hackeadas por personas 
 Les recomiendo la siguiente herramienta de windows, process monitor ayuda a grabar los procesos de un computador y luego guardarlo en csv para posteriormente ser usados como prueba de robo de informacion. https://learn.microsoft.com/es-es/sysinternals/downloads/procmon . los procesos svchost, msedge y wininint, son los mas usados para esconder un hackeo.
 
 
-En un celular puede obtener el listado de las veces que se abren las aplicaciones, usando "ActionDash" y tener el listado de hora y fecha que se abrió cada aplicación. https://play.google.com/store/apps/details?id=com.actiondash.playstore&hl=es_CO
-
+En un celular puede obtener el listado de las veces que se abren las aplicaciones, usando "ActionDash" o "AppUsage" y tener el listado de hora y fecha que se abrió cada aplicación. https://play.google.com/store/apps/details?id=com.actiondash.playstore&hl=es_CO   - 
+https://play.google.com/store/apps/details?id=com.a0soft.gphone.uninstaller
 
 En Whatsap puedes ver si esta abierto en otro dispositivo con la opción "Dispositivos vinculados" .
 
